@@ -5,7 +5,7 @@ Connect your game with Newgrounds.js
 init(appID: string, cipher: string, config: object) 
 ```
 
-## Example
+**Example**
 
 ```js
 import { init } from "newgrounds";
