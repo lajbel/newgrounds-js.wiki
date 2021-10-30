@@ -1,13 +1,11 @@
-# Functions
-
-## init
+# init
 Connect your game with Newgrounds.js
 
 ```js 
 init(appID: string, cipher: string, config: object) 
 ```
 
-### Example
+## Example
 
 ```js
 import { init } from "newgrounds";
@@ -17,5 +15,5 @@ init("521024:EFSANEL", "flsa9qlence/==", {
 });
 ```
 
-## unlockMedal
+# unlockMedal
 Unlock a medal
