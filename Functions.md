@@ -1,16 +1,16 @@
-# init
+# connect
 Connect your game with Newgrounds.js
 
 ```ts 
-init(appID: string, cipher: string, config: object) 
+connect(appID: string, cipher: string, config: object) 
 ```
 
 **Example**
 
 ```js
-import { init } from "newgrounds";
+import { connect } from "newgrounds.js";
 
-init("521024:EFSANEL", "flsa9qlence/==", { 
+connect("521024:EFSANEL", "flsa9qlence/==", { 
     debug: true, // use debugs mode - default false 
 });
 ```
