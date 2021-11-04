@@ -24,6 +24,8 @@ unlockMedal(id: number);
 
 **Example**
 ```js
+import { unlockMedal } from "newgrounds.js";
+
 unlockMedal(251921);
 ```
 # postScore
@@ -36,5 +38,7 @@ postScore(id: number, score: number);
 **Example**
 
 ```js
+import { postScore } from "newgrounds.js";
+
 postScore(52102, 1) // scoreboard id and score for post 
 ```
