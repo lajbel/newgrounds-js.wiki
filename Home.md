@@ -6,5 +6,6 @@ Newgrounds.Js is a Library for javascript, for use Newgrounds Functions like med
 
 # Useful Links
 
+* [Guide](https://github.com/lajbel/newgrounds-js/wiki/Guide)
 * [Newgrounds.io site](https://newgrounds.io)
 * [Newgrounds site](https://newgrounds.com)
