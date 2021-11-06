@@ -15,8 +15,8 @@ connect("521024:EFSANEL", "flsa9qlence/==", {
 });
 ```
 
-# unlockMedal <[Source](https://www.newgrounds.io/help//components/#medal-unlock)>
-Unlock a medal
+# unlockMedal
+Unlock a medal. <[Source](https://www.newgrounds.io/help//components/#medal-unlock)>
 
 ```ts
 unlockMedal(id: number);
@@ -28,8 +28,8 @@ import { unlockMedal } from "newgrounds.js";
 
 unlockMedal(251921);
 ```
-# postScore <[Source](https://www.newgrounds.io/help//components/#scoreboard-postscore)>
-Post a score in a scoreboard
+# postScore
+Post a score in a scoreboard. <[Source](https://www.newgrounds.io/help//components/#scoreboard-postscore)>
 
 ```ts
 postScore(id: number, score: number);
@@ -43,8 +43,8 @@ import { postScore } from "newgrounds.js";
 postScore(52102, 1) // scoreboard id and score for post 
 ```
 
-# getScores <[Source](https://www.newgrounds.io/help//components/#scoreboard-getscores)>
-Get scores data from a Scoreboard
+# getScores
+Get scores data from a Scoreboard. <[Source](https://www.newgrounds.io/help//components/#scoreboard-getscores)>
 
 ```ts
 getScores(id: number, user: number | string, period: string, social: boolean, skip: number, limit: number);
